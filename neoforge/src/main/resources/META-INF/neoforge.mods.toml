@@ -1,0 +1,34 @@
+modLoader="javafml"
+loaderVersion="${neoforge_loader_version_range}"
+license="${license}"
+issueTrackerURL="https://github.com/iChun/MobDismemberment/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${version}"
+displayName="${mod_name}"
+authors="Astryxion"
+credits="Astryxion, iChun, ThatSoulyGuy"
+# Client-only visual mod: do not require it on the dedicated server / matching versions.
+displayTest="IGNORE_ALL_VERSION"
+description='''
+Dismember mobs! When zombies, skeletons, and creepers die, they fall apart into pieces.
+Client-side only — safe to omit from dedicated servers (install on clients for the effect).
+'''
+
+[[mixins]]
+config = "${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neoforge_version},)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="CLIENT"
